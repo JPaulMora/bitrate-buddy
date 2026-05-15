@@ -209,7 +209,7 @@
       onLoaded={updateDuration}
     />
     <VideoPane
-      label="HandBrake export"
+      label="Compressed export"
       src={srcB}
       bind:videoEl={videoB}
       onFileSelect={(f) => setVideoFile('b', f)}

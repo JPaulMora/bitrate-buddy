@@ -1,6 +1,6 @@
 # Bitrate Buddy
 
-Compare your **source** video with a **HandBrake** (or other) export—side by side, frame by frame. Capture stills at the same timestamp, overlay them, or run a pixel diff to spot compression artifacts.
+Compare your **source** video with a **compressed export**—side by side, frame by frame. Capture stills at the same timestamp, overlay them, or run a pixel diff to spot compression artifacts.
 
 Videos stay in your browser. Only captured PNG frames are sent to the API when you run **Advanced diff**.
 
@@ -35,7 +35,7 @@ Open http://localhost:5173
 
 ## Usage
 
-1. Load **Video A** (source) and **Video B** (HandBrake export).
+1. Load **Source** and **Compressed export** (e.g. your HandBrake output).
 2. Use the shared scrubber and play/pause to align the same moment in both clips.
 3. Click **Capture frame** to grab stills from both players.
 4. Switch compare modes:
