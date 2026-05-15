@@ -70,6 +70,19 @@ Only **captured PNG frames** are sent to `/api/diff`, not full videos. The API e
 
 The frontend rejects oversized payloads before `fetch`.
 
+## GitHub
+
+After cloning, create the remote repo and push:
+
+```bash
+# With GitHub CLI (brew install gh && gh auth login)
+gh repo create video-comparator --public --source=. --remote=origin --push
+
+# Or manually: create an empty repo on GitHub, then:
+git remote add origin git@github.com:YOUR_USER/video-comparator.git
+git push -u origin main
+```
+
 ## Project layout
 
 ```
