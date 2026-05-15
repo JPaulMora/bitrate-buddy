@@ -4,7 +4,7 @@ from pydantic import BaseModel, Field
 
 from app.diff import DiffMode, compare_images
 
-app = FastAPI(title="Video Comparator API")
+app = FastAPI(title="Bitrate Buddy API")
 
 app.add_middleware(
     CORSMiddleware,

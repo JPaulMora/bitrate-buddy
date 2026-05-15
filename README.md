@@ -1,6 +1,6 @@
-# Video Comparator
+# Bitrate Buddy
 
-Compare two local video files side by side, capture frames at the same timestamp, and preview differences in the browser or via OpenCV on a small FastAPI backend.
+Compare your **source** video with a **HandBrake** (or other) export—side by side, frame by frame. Capture stills at the same timestamp, overlay them, or run a pixel diff to spot compression artifacts.
 
 Videos stay in your browser. Only captured PNG frames are sent to the API when you run **Advanced diff**.
 
@@ -35,7 +35,7 @@ Open http://localhost:5173
 
 ## Usage
 
-1. Load **Video A** and **Video B** (local files).
+1. Load **Video A** (source) and **Video B** (HandBrake export).
 2. Use the shared scrubber and play/pause to align the same moment in both clips.
 3. Click **Capture frame** to grab stills from both players.
 4. Switch compare modes:
@@ -76,10 +76,10 @@ After cloning, create the remote repo and push:
 
 ```bash
 # With GitHub CLI (brew install gh && gh auth login)
-gh repo create video-comparator --public --source=. --remote=origin --push
+gh repo create bitrate-buddy --public --source=. --remote=origin --push
 
 # Or manually: create an empty repo on GitHub, then:
-git remote add origin git@github.com:YOUR_USER/video-comparator.git
+git remote add origin git@github.com:YOUR_USER/bitrate-buddy.git
 git push -u origin main
 ```
 

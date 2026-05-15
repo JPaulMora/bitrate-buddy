@@ -193,7 +193,7 @@
 
 <main>
   <header class="app-header">
-    <h1>Video Comparator</h1>
+    <h1>Bitrate Buddy</h1>
     <span class="api-status" class:online={apiOnline === true} class:offline={apiOnline === false}>
       API {apiOnline === true ? 'online' : apiOnline === false ? 'offline' : '…'}
     </span>
@@ -201,7 +201,7 @@
 
   <div class="players">
     <VideoPane
-      label="Video A"
+      label="Source"
       src={srcA}
       bind:videoEl={videoA}
       onFileSelect={(f) => setVideoFile('a', f)}
@@ -209,7 +209,7 @@
       onLoaded={updateDuration}
     />
     <VideoPane
-      label="Video B"
+      label="HandBrake export"
       src={srcB}
       bind:videoEl={videoB}
       onFileSelect={(f) => setVideoFile('b', f)}
